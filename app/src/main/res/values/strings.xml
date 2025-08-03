@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">DailyQuiz</string>
+    <string name="dailyquiz">DAILYQUIZ</string>
+    <string name="History">История</string>
+    <string name="START_QUIZ">НАЧАТЬ ВИКТОРИНУ</string>
+    <string name="question_number">Вопрос %1$d из %2$d</string>
+</resources>
